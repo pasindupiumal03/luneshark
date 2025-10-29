@@ -240,7 +240,7 @@ export default function HomePage() {
                   className="w-5 h-5 rounded-md object-cover"
                 />
               </Button>
-              <Button
+              {/* <Button
                 size="icon"
                 variant="ghost"
                 className="bg-white/80 hover:bg-white border border-gray-200 text-gray-700 backdrop-blur-md shadow-sm hover:shadow-md transition-all duration-200"
@@ -257,7 +257,7 @@ export default function HomePage() {
                   alt="Telegram"
                   className="w-5 h-5 rounded-md object-cover"
                 />
-              </Button>
+              </Button> */}
               <Button
                 size="icon"
                 variant="ghost"
